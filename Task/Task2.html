@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+
+    <style>
+        .custom-list {
+            list-style-image: url('word-image-106.png');
+        }
+        .custom-list {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.custom-list li {
+    list-style-image: none;
+    position: relative;
+}
+
+.custom-list li::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-image: url('word-image-106.png');
+    background-size: cover;
+    background-position: center;
+    margin-right: 8px;
+}
+    </style>
+</head>
+<body>
+
+    <h3>Unordered List with Custom Bullet Image:</h3>
+
+    <ul class="custom-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <br>
+    <hr>
+    <br>
+
+    <h3>Example :</h3>
+
+    <ol>
+        <li>Arch</li>
+        <li>Os</li>
+        <li>
+            Web
+            <ol>
+                <li>html</li>
+                <li>css</li>
+                <li>javascript</li>
+            </ol>
+        </li>
+    </ol>
+
+</body>
+</html>
